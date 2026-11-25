@@ -7,3 +7,5 @@
 [Диаграмма Ганта](https://github.com/users/bukkusuro/projects/2/views/2) · [Беклог](https://github.com/users/bukkusuro/projects/2/views/1)
 
 Лабораторная работа № 3: [Процесс разработки](https://github.com/bukkusuro/meme-editor-srs/wiki/Процесс-разработки) · [Выпуск v1.0.0](https://github.com/bukkusuro/meme-editor-srs/releases/tag/v1.0.0).
+
+Лабораторная работа № 5 — [моделирование поведения](https://github.com/bukkusuro/meme-editor-srs/wiki/Моделирование-поведения).
